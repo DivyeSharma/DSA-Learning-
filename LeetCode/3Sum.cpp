@@ -59,10 +59,10 @@ int main(){
         cout << "[";
         cout << result[i][0] << " ";
         cout << result[i][1] << " ";
-        cout << result[i][2] << " ";
+        cout << result[i][2] << "]";
         cout << endl;
 
     }
     return 0;
-    
+
 }
